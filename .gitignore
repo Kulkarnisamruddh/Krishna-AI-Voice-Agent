@@ -1,0 +1,21 @@
+# Virtual environments
+.ven/
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+*.env
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Operating system / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
